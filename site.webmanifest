@@ -1,0 +1,28 @@
+{
+  "name": "Hoyo en Uno",
+  "short_name": "Hoyo en Uno",
+  "description": "Hoyo en Uno es el minigolf de 18 hoyos de La Paz. Elige día y horario, reserva por WhatsApp y sin depósito previo.",
+  "lang": "es",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6F3E7",
+  "theme_color": "#F6F3E7",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
